@@ -1,3 +1,8 @@
+mod server;
+mod constants;
+
+use server::listener::listen;
+
 fn main() {
-    println!("Hello, world!");
+    listen(constants::IP);
 }
